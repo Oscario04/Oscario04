@@ -27,7 +27,7 @@ Me gusta llevar la IA del notebook al producto: **datos limpios, métricas hones
 
 ## 🚀 Proyectos destacados
 
-### 🎙️ Odelan: asistente personal por voz, 100 % local
+### 🎙️ [Odelan](https://github.com/Oscario04/odelan): asistente personal por voz, 100 % local
 Un agente que investiga, organiza, redacta y ejecuta tareas en la Mac. **Pide autorización antes de cualquier acción con efectos.**
 - **Palabra de activación propia:** un detector ligero (~2 % de un núcleo) escucha "Odelan" y Whisper lo confirma. Lo entrené solo con voces sintéticas.
 - **Cerebro híbrido:** usa OpenAI o un modelo local con Ollama (qwen), y guarda memoria con embeddings locales.
