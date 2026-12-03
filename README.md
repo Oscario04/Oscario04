@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Oscar Guzmán · Desarrollador de IA y automatización · Guadalajara, México">
+  <img src="assets/banner.svg" width="100%" alt="Oscar Guzmán · Desarrollador de IA y automatización · Guadalajara, México">
 </p>
 
 <p align="center">
