@@ -19,7 +19,7 @@ Estudio la Licenciatura en Inteligencia Artificial y Ciencia de Datos en el CUGD
 **Disponible para** proyectos freelance y posiciones de AI Engineer, ML Engineer, Automation Engineer o Backend (Python), en remoto o híbrido.
 
 <p align="center">
-  <img src="assets/numbers.svg" width="100%" alt="6 proyectos destacados · F1 macro de 0.859 · 68 FPS en CPU · ~2% de CPU para la palabra de activación · 1,500 corridas experimentales">
+  <img src="assets/cifras.svg" width="100%" alt="6 proyectos destacados · F1 macro de 0.859 · 68 FPS en CPU · ~2% de CPU para la palabra de activación · 1,500 corridas experimentales">
 </p>
 
 ## Áreas de trabajo
@@ -69,12 +69,12 @@ Estudio la Licenciatura en Inteligencia Artificial y Ciencia de Datos en el CUGD
 ## Proyectos
 
 <p align="center">
-  <a href="https://github.com/Oscario04/odelan"><img src="assets/card-odelan.svg" width="49%" alt="Odelan: asistente de voz 100 % local"></a>
-  <a href="https://github.com/Oscario04/quantum-kmeans"><img src="assets/card-quantum.svg" width="49%" alt="Quantum K-Means: tesis de clustering cuántico"></a>
-  <a href="https://github.com/Oscario04/nutrivision-mx"><img src="assets/card-nutrivision.svg" width="49%" alt="NutriVisión MX: platillos mexicanos y calorías en tiempo real"></a>
-  <a href="https://github.com/Oscario04/GdlQueHacerFront"><img src="assets/card-gdl.svg" width="49%" alt="GDL Qué Hacer: eventos con recomendaciones personalizadas"></a>
-  <a href="https://github.com/Oscario04/Vision-Por-computadoras-YOLO"><img src="assets/card-yolo.svg" width="49%" alt="Conteo de objetos con YOLO"></a>
-  <a href="https://github.com/Oscario04/devlisisback"><img src="assets/card-devlisis.svg" width="49%" alt="Devlisis API: backend de captura de leads"></a>
+  <a href="https://github.com/Oscario04/odelan"><img src="assets/proyecto-odelan.svg" width="49%" alt="Odelan: asistente de voz 100 % local"></a>
+  <a href="https://github.com/Oscario04/quantum-kmeans"><img src="assets/proyecto-quantum.svg" width="49%" alt="Quantum K-Means: tesis de clustering cuántico"></a>
+  <a href="https://github.com/Oscario04/nutrivision-mx"><img src="assets/proyecto-nutrivision.svg" width="49%" alt="NutriVisión MX: platillos mexicanos y calorías en tiempo real"></a>
+  <a href="https://github.com/Oscario04/GdlQueHacerFront"><img src="assets/proyecto-gdl.svg" width="49%" alt="GDL Qué Hacer: eventos con recomendaciones personalizadas"></a>
+  <a href="https://github.com/Oscario04/Vision-Por-computadoras-YOLO"><img src="assets/proyecto-yolo.svg" width="49%" alt="Conteo de objetos con YOLO"></a>
+  <a href="https://github.com/Oscario04/devlisisback"><img src="assets/proyecto-devlisis.svg" width="49%" alt="Devlisis API: backend de captura de leads"></a>
 </p>
 
 <details>
