@@ -64,7 +64,7 @@ Detección y conteo de objetos en video desde la cámara del celular, con eviden
 
 `YOLO` `OpenCV` `Python`
 
-### 🏢 [Devlisis API](https://github.com/Oscario04/devlisisback): backend de captura de leads · [demo](https://devlisis-api.vercel.app)
+### 🏢 [Devlisis API](https://github.com/Oscario04/devlisisback): backend de captura de leads
 API para mi marca **Devlisis**: recibe leads de la landing, los guarda y avisa por correo. Está organizada por capas (rutas, servicios, repositorios y esquemas) y desplegada en Vercel.
 
 `FastAPI` `Pydantic v2` `MongoDB` `SMTP` `Vercel`
