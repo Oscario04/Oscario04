@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Oscar Guzmán · Desarrollador de IA y automatización · Guadalajara, México">
+  <img src="assets/banner-odelan.svg" width="100%" alt="Oscar Guzmán · Desarrollador de IA y automatización · Guadalajara, México">
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ Mi trabajo cubre el ciclo completo: análisis del problema, datos, modelado, API
 
 Estudio la Licenciatura en Inteligencia Artificial y Ciencia de Datos en el CUGDL de la Universidad de Guadalajara, donde desarrollo una tesis sobre [clustering con computación cuántica](https://github.com/Oscario04/quantum-kmeans). Además, desarrollo proyectos para clientes bajo mi marca, Devlisis.
 
-**Disponible para** proyectos freelance y posiciones de AI Engineer, ML Engineer, Automation Engineer o Backend (Python), en remoto o híbrido.
+Abierto a colaborar en proyectos de IA y automatización.
 
 <p align="center">
   <img src="assets/cifras.svg" width="100%" alt="6 proyectos destacados · F1 macro de 0.859 · 68 FPS en CPU · ~2% de CPU para la palabra de activación · 1,500 corridas experimentales">
@@ -113,12 +113,12 @@ Estudio la Licenciatura en Inteligencia Artificial y Ciencia de Datos en el CUGD
 
 ## Contacto
 
-Para proyectos o vacantes: [LinkedIn](https://www.linkedin.com/in/oscar-guzman-496329280) · [oscar.david.guzman.mares2004@gmail.com](mailto:oscar.david.guzman.mares2004@gmail.com) · [oscar.guzman@antropa.ai](mailto:oscar.guzman@antropa.ai)
+Para proyectos y colaboraciones: [LinkedIn](https://www.linkedin.com/in/oscar-guzman-496329280) · [oscar.david.guzman.mares2004@gmail.com](mailto:oscar.david.guzman.mares2004@gmail.com) · [oscar.guzman@antropa.ai](mailto:oscar.guzman@antropa.ai)
 
 <details>
 <summary>English</summary>
 <br>
 
-AI and automation engineer based in Guadalajara, Mexico. I build production AI systems end to end: LLM agents with human-in-the-loop approvals, on-device voice assistants, n8n and API automations, FastAPI backends and real-time computer vision (0.859 macro-F1 at 68 FPS on CPU). B.Sc. candidate in AI and Data Science at the University of Guadalajara. Open to freelance work and full-time remote roles.
+AI and automation engineer based in Guadalajara, Mexico. I build production AI systems end to end: LLM agents with human-in-the-loop approvals, on-device voice assistants, n8n and API automations, FastAPI backends and real-time computer vision (0.859 macro-F1 at 68 FPS on CPU). B.Sc. candidate in AI and Data Science at the University of Guadalajara. Open to collaborating on AI and automation projects.
 
 </details>
