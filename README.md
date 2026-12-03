@@ -3,9 +3,14 @@
 </p>
 
 <p align="center">
+  <a href="https://oscario04.github.io"><img src="https://img.shields.io/badge/Sitio_web-oscario04.github.io-4cc9ff?style=flat-square&logo=googlechrome&logoColor=white" alt="Sitio web"></a>
   <a href="https://www.linkedin.com/in/oscar-guzman-496329280"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:oscar.david.guzman.mares2004@gmail.com"><img src="https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="mailto:oscar.guzman@antropa.ai"><img src="https://img.shields.io/badge/ANTROPA-1f2937?style=flat-square&logo=maildotru&logoColor=white" alt="Correo ANTROPA"></a>
+</p>
+
+<p align="center">
+  <a href="mailto:oscar.david.guzman.mares2004@gmail.com">oscar.david.guzman.mares2004@gmail.com</a> · <a href="mailto:oscar.guzman@antropa.ai">oscar.guzman@antropa.ai</a> · <a href="https://www.linkedin.com/in/oscar-guzman-496329280">LinkedIn</a> · <a href="https://oscario04.github.io">oscario04.github.io</a>
 </p>
 
 ## Sobre mí
@@ -113,7 +118,14 @@ Abierto a colaborar en proyectos de IA y automatización.
 
 ## Contacto
 
-Para proyectos y colaboraciones: [LinkedIn](https://www.linkedin.com/in/oscar-guzman-496329280) · [oscar.david.guzman.mares2004@gmail.com](mailto:oscar.david.guzman.mares2004@gmail.com) · [oscar.guzman@antropa.ai](mailto:oscar.guzman@antropa.ai)
+Para proyectos y colaboraciones:
+
+| | |
+|---|---|
+| Correo | [oscar.david.guzman.mares2004@gmail.com](mailto:oscar.david.guzman.mares2004@gmail.com) |
+| Correo ANTROPA | [oscar.guzman@antropa.ai](mailto:oscar.guzman@antropa.ai) |
+| LinkedIn | [linkedin.com/in/oscar-guzman-496329280](https://www.linkedin.com/in/oscar-guzman-496329280) |
+| Sitio web | [oscario04.github.io](https://oscario04.github.io) |
 
 <details>
 <summary>English</summary>
