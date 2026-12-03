@@ -54,7 +54,7 @@ Plataforma completa que recolecta eventos de varias fuentes, los normaliza y los
 
 `FastAPI` `MongoDB Atlas` `scikit-learn` `React` `TypeScript` `GitHub Actions` `Vercel` · [Frontend](https://github.com/Oscario04/GdlQueHacerFront)
 
-### ⚛️ Quantum K-Means: tesis de investigación
+### ⚛️ [Quantum K-Means](https://github.com/Oscario04/quantum-kmeans): tesis de investigación
 Comparo K-Means cuántico (Qiskit, *swap test*) contra K-Means clásico en 4 familias de datos (gaussianos, lunas, espirales y con valores atípicos), de 2 a 32 dimensiones. Mido el efecto del ruido cuántico y del número de *shots*, con 25 repeticiones por configuración.
 
 `Qiskit` `Qiskit Aer` `scikit-learn` `Python`
