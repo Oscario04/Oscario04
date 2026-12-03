@@ -3,108 +3,70 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/oscar-guzman-496329280"><img src="https://img.shields.io/badge/LinkedIn-Contáctame-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:oscar.david.guzman.mares2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-Escríbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="mailto:oscar.guzman@antropa.ai"><img src="https://img.shields.io/badge/ANTROPA-Correo-111111?style=for-the-badge&logo=maildotru&logoColor=white" alt="Correo ANTROPA"></a>
+  <a href="https://www.linkedin.com/in/oscar-guzman-496329280"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:oscar.david.guzman.mares2004@gmail.com"><img src="https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:oscar.guzman@antropa.ai"><img src="https://img.shields.io/badge/ANTROPA-1f2937?style=flat-square&logo=maildotru&logoColor=white" alt="Correo ANTROPA"></a>
 </p>
 
-## 👋 Sobre mí
+## Sobre mí
 
-Soy desarrollador de **inteligencia artificial y automatización** en Guadalajara, México. Estudio la **Licenciatura en Inteligencia Artificial y Ciencia de Datos** en el CUGDL de la Universidad de Guadalajara, y al mismo tiempo construyo sistemas reales para clientes y para mi marca, **Devlisis**.
+Desarrollador de inteligencia artificial y automatización en Guadalajara, México. Diseño y construyo sistemas de IA que operan en producción: agentes con LLMs, automatización de procesos de negocio, servicios backend y modelos de visión por computadora.
 
-Lo que más me gusta es llevar la IA **del notebook al producto**: tomar un problema concreto de un negocio, como responder clientes, capturar leads, revisar imágenes o sacar reportes, y convertirlo en algo que funciona todos los días sin que nadie lo tenga que empujar.
+Mi trabajo cubre el ciclo completo: análisis del problema, datos, modelado, API, interfaz, despliegue y operación. Doy prioridad a la evaluación rigurosa, a la seguridad y al control de costos, incluido el uso de modelos locales cuando la privacidad o el presupuesto lo requieren.
 
-He trabajado de punta a punta: **datos, modelos, backends, frontends, despliegue y automatización**. Por eso puedo entregar soluciones completas, no solo piezas sueltas.
+Estudio la Licenciatura en Inteligencia Artificial y Ciencia de Datos en el CUGDL de la Universidad de Guadalajara, donde desarrollo una tesis sobre [clustering con computación cuántica](https://github.com/Oscario04/quantum-kmeans). Además, desarrollo proyectos para clientes bajo mi marca, Devlisis.
 
-<table>
-  <tr>
-    <td>📍 <b>Ubicación</b></td><td>Guadalajara, Jalisco, México · trabajo remoto o híbrido</td>
-  </tr>
-  <tr>
-    <td>🎓 <b>Formación</b></td><td>Lic. en Inteligencia Artificial y Ciencia de Datos, CUGDL, UdeG (en curso)</td>
-  </tr>
-  <tr>
-    <td>🔬 <b>Investigación</b></td><td>Tesis sobre <a href="https://github.com/Oscario04/quantum-kmeans">clustering con computación cuántica</a></td>
-  </tr>
-  <tr>
-    <td>🏢 <b>Marca propia</b></td><td>Devlisis: desarrollo de software y automatización para negocios</td>
-  </tr>
-  <tr>
-    <td>🎯 <b>Busco</b></td><td>Proyectos freelance y puestos de <b>AI Engineer</b>, <b>ML Engineer</b>, <b>desarrollador de automatización</b> o <b>backend con Python</b></td>
-  </tr>
-</table>
+**Disponible para** proyectos freelance y posiciones de AI Engineer, ML Engineer, Automation Engineer o Backend (Python), en remoto o híbrido.
 
 <p align="center">
-  <img src="assets/numbers.svg" width="100%" alt="En números: 6 proyectos destacados, F1 de 0.859, 68 FPS en CPU, ~2% de CPU para la palabra de activación, 1,500 corridas experimentales">
+  <img src="assets/numbers.svg" width="100%" alt="6 proyectos destacados · F1 macro de 0.859 · 68 FPS en CPU · ~2% de CPU para la palabra de activación · 1,500 corridas experimentales">
 </p>
 
-## 💼 Qué puedo hacer por tu negocio
+## Áreas de trabajo
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 Agentes y asistentes con IA</h3>
-      Asistentes que entienden lo que les pides y <b>hacen el trabajo</b>, no solo platican.
+      <b>Agentes y asistentes con LLMs</b>
       <ul>
-        <li>Chatbots que responden con la información de tu empresa (RAG)</li>
-        <li>Asistentes de voz, también 100 % locales por privacidad</li>
-        <li>Agentes que usan herramientas (correo, agenda, web, archivos) y <b>piden permiso</b> antes de actuar</li>
-        <li>Modelos en la nube (OpenAI) o locales (Ollama) para bajar costos</li>
+        <li>RAG sobre documentación y datos internos</li>
+        <li>Agentes con uso de herramientas (correo, calendario, web, archivos) y flujos de aprobación humana</li>
+        <li>Asistentes de voz on-device: wake word, STT y TTS</li>
+        <li>Arquitecturas híbridas OpenAI / Ollama con fallback automático</li>
       </ul>
-      <sub>Ideal para: atención a clientes, soporte interno, asistentes personales.</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ Automatización de procesos</h3>
-      Quito las tareas repetitivas que le roban horas a tu equipo.
+      <b>Automatización de procesos</b>
       <ul>
-        <li>Bots de WhatsApp para atender y tomar pedidos</li>
-        <li>Captura de leads desde tu web, con aviso inmediato</li>
-        <li>Correos, reportes y recordatorios automáticos</li>
-        <li>Conexión entre CRMs, hojas de cálculo y APIs con <b>n8n</b></li>
+        <li>Flujos en n8n integrados con WhatsApp, CRMs, hojas de cálculo y APIs</li>
+        <li>Captura y enrutamiento de leads con notificación en tiempo real</li>
+        <li>Pipelines programados de ingesta y normalización de datos</li>
+        <li>Reportes y notificaciones automatizadas</li>
       </ul>
-      <sub>Ideal para: pymes, ventas, operación y administración.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔌 APIs y plataformas web</h3>
-      Sistemas a la medida, seguros y listos para crecer.
+      <b>Backend y plataformas</b>
       <ul>
-        <li>Backends con <b>FastAPI</b>, MongoDB y PostgreSQL/PostGIS</li>
-        <li>Autenticación JWT, roles, límite de peticiones y anti-bots</li>
-        <li>Paneles de administración en React + TypeScript</li>
-        <li>Despliegue en Vercel o Docker, con tareas programadas en GitHub Actions</li>
+        <li>APIs con FastAPI y Pydantic sobre MongoDB y PostgreSQL/PostGIS</li>
+        <li>Autenticación JWT, control de acceso por rol, rate limiting y protección anti-bot</li>
+        <li>Frontends en React y TypeScript</li>
+        <li>Despliegue en Docker y Vercel, CI/CD con GitHub Actions</li>
       </ul>
-      <sub>Ideal para: plataformas de cursos, punto de venta, logística y conciliación.</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>👁️ Visión por computadora</h3>
-      Modelos que ven y cuentan, optimizados para correr en tiempo real.
+      <b>Visión por computadora</b>
       <ul>
-        <li>Clasificación de imágenes (MobileNet, EfficientNet)</li>
-        <li>Detección y conteo de objetos en video (YOLO)</li>
-        <li>Optimización con <b>ONNX</b> para que corran en computadoras normales</li>
-        <li>Evaluación honesta: datos sin fuga, métricas claras y pruebas fuera de distribución</li>
+        <li>Clasificación (MobileNetV3, EfficientNet) y detección y conteo de objetos (YOLO)</li>
+        <li>Optimización de inferencia con ONNX Runtime para CPU</li>
+        <li>Evaluación sin fuga de datos, con deduplicación perceptual y pruebas fuera de distribución</li>
       </ul>
-      <sub>Ideal para: retail, control de accesos, inventarios y salud.</sub>
     </td>
   </tr>
 </table>
 
-## 🧭 Cómo trabajo
-
-<table>
-  <tr>
-    <td align="center" width="25%"><h3>1️⃣</h3><b>Entiendo el problema</b><br><sub>Una llamada corta para saber qué te quita tiempo o dinero y cómo medir el éxito.</sub></td>
-    <td align="center" width="25%"><h3>2️⃣</h3><b>Prototipo rápido</b><br><sub>Una primera versión funcional en días, no meses, para validar antes de invertir más.</sub></td>
-    <td align="center" width="25%"><h3>3️⃣</h3><b>Producto completo</b><br><sub>Código limpio, seguro y documentado, con métricas reales de cómo funciona.</sub></td>
-    <td align="center" width="25%"><h3>4️⃣</h3><b>Entrega y soporte</b><br><sub>Lo dejo funcionando en tu entorno, te enseño a usarlo y doy seguimiento.</sub></td>
-  </tr>
-</table>
-
-**Mis principios:** privacidad desde el diseño (tus datos no salen sin necesidad), la IA pide permiso antes de hacer algo importante, costos bajos (uso modelos locales cuando conviene) y métricas honestas, sin promesas infladas.
-
-## 🚀 Proyectos
+## Proyectos
 
 <p align="center">
   <a href="https://github.com/Oscario04/odelan"><img src="assets/card-odelan.svg" width="49%" alt="Odelan: asistente de voz 100 % local"></a>
@@ -116,48 +78,47 @@ He trabajado de punta a punta: **datos, modelos, backends, frontends, despliegue
 </p>
 
 <details>
-<summary><b>🧰 Experiencia con clientes</b> (código privado), clic para ver</summary>
+<summary><b>Notas técnicas</b></summary>
 <br>
 
-- **ANTROPA Academy:** plataforma de cursos en línea (LMS) con sitio público y paneles para administración, instructores y estudiantes, con inscripciones, pagos, progreso, certificados y funciones con IA. Hecha con React, FastAPI, MongoDB y Docker.
-- **Bot de WhatsApp con n8n** para un negocio de distribución: atención y pedidos automatizados.
-- **Detección de marcas con IA** para campañas de medios: backend con FastAPI y PostgreSQL, con análisis de detecciones y reportes.
-- **Sistemas de punto de venta, fletes y conciliación de pagos y facturas:** backends y frontends a la medida.
+**Odelan.** Detección de wake word en dos etapas: un clasificador ligero, entrenado con voz sintética, filtra candidatos con ~2% de un núcleo y Whisper confirma. El agente combina OpenAI y Ollama (qwen) con fallback, memoria semántica con embeddings locales, TTS con Kokoro y un modelo de permisos de tres niveles (libre, con aprobación o bloqueado). La integración con macOS se hace con una app nativa en Swift.
+
+**Quantum K-Means.** Estimación de distancias con swap-test (amplitude y angle embedding) en Qiskit Aer, comparada contra K-Means clásico en cuatro familias de datos, de 2 a 32 dimensiones. Bajo ruido simulado, el error del amplitude embedding crece 6.3 veces, contra 2.8 veces del angle embedding.
+
+**NutriVisión MX.** 9,466 imágenes con particiones sin fuga (deduplicación con pHash y separación por clúster). MobileNetV3-Large alcanza el mismo F1 que EfficientNet-B0 con 1.75 veces menos latencia en ONNX. Validación externa con ISIA Food-500.
+
+**GDL Qué Hacer.** Pipeline programado en GitHub Actions: scraping, geocodificación y puntuación de calidad con ML. Recomendaciones con TF-IDF, KNN y SVM, con manejo de cold start, y panel de moderación.
 
 </details>
 
 <details>
-<summary><b>📊 Detalles técnicos de los proyectos</b>, clic para ver</summary>
+<summary><b>Proyectos con clientes</b> (código privado)</summary>
 <br>
 
-- **Odelan:** un detector ligero escucha "Odelan" y Whisper lo confirma. Usa OpenAI u Ollama (qwen), guarda memoria con embeddings locales, habla con Kokoro y tiene niveles de permiso (libre, pide un "sí" o bloqueado). Controla macOS con una app propia en Swift.
-- **Quantum K-Means:** compara swap-test con amplitude y angle embedding contra K-Means clásico en 4 familias de datos, de 2 a 32 dimensiones. Con ruido, el error del amplitude embedding sube 6.3 veces.
-- **NutriVisión MX:** 9,466 imágenes sin fuga entre particiones, con duplicados detectados por pHash. MobileNetV3 tiene el mismo F1 que EfficientNet, pero es 1.75 veces más rápido. Lo validé con un conjunto independiente (ISIA Food-500).
-- **GDL Qué Hacer:** pipeline automático con GitHub Actions (scraping, geocodificación y puntaje de calidad con ML), recomendaciones con TF-IDF, KNN y SVM, y panel de administración con cola de revisión.
+- **ANTROPA Academy:** LMS con portales de administración, instructores y estudiantes: inscripciones, pagos, seguimiento de progreso, certificados y funciones con IA. React, FastAPI, MongoDB y Docker.
+- **Automatización de pedidos por WhatsApp** para una distribuidora, con n8n.
+- **Detección de marcas con IA** en campañas de medios: backend con FastAPI y PostgreSQL, con análisis y reportes.
+- **Sistemas a la medida** de punto de venta, logística de fletes y conciliación de pagos y facturas.
 
 </details>
 
-## 🛠️ Herramientas
+## Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,sklearn,opencv,ts,react,tailwind,mongodb,postgres,docker,swift,git,githubactions,vercel,linux&perline=8" alt="Python, FastAPI, PyTorch, scikit-learn, OpenCV, TypeScript, React, Tailwind, MongoDB, PostgreSQL, Docker, Swift, Git, GitHub Actions, Vercel, Linux">
 </p>
 <p align="center">
-  <code>LLMs</code> <code>RAG</code> <code>LangChain / LangGraph</code> <code>Ollama</code> <code>Whisper</code> <code>YOLO</code> <code>ONNX</code> <code>Qiskit</code> <code>n8n</code> <code>WhatsApp</code>
+  <code>LLMs</code> <code>RAG</code> <code>LangChain</code> <code>LangGraph</code> <code>Ollama</code> <code>Whisper</code> <code>YOLO</code> <code>ONNX</code> <code>Qiskit</code> <code>n8n</code>
 </p>
 
-## 📫 ¿Trabajamos juntos?
+## Contacto
 
-<p align="center">
-  ¿Tienes un proceso que quieres automatizar o una vacante de IA? <b>Escríbeme y te respondo en menos de 24 horas.</b><br><br>
-  <a href="https://www.linkedin.com/in/oscar-guzman-496329280"><img src="https://img.shields.io/badge/LinkedIn-oscar--guzman-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:oscar.david.guzman.mares2004@gmail.com"><img src="https://img.shields.io/badge/oscar.david.guzman.mares2004@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="mailto:oscar.guzman@antropa.ai"><img src="https://img.shields.io/badge/oscar.guzman@antropa.ai-111111?style=flat-square&logo=maildotru&logoColor=white" alt="Correo ANTROPA"></a>
-</p>
+Para proyectos o vacantes: [LinkedIn](https://www.linkedin.com/in/oscar-guzman-496329280) · [oscar.david.guzman.mares2004@gmail.com](mailto:oscar.david.guzman.mares2004@gmail.com) · [oscar.guzman@antropa.ai](mailto:oscar.guzman@antropa.ai)
 
 <details>
-<summary>🇺🇸 English</summary>
+<summary>English</summary>
 <br>
 
-I'm an **AI & automation developer** from Guadalajara, Mexico, studying AI & Data Science at the University of Guadalajara. I build LLM agents and voice assistants (fully local, with a custom wake word), n8n/WhatsApp automations, FastAPI backends and real-time computer-vision models (0.859 macro-F1 at 68 FPS on CPU). **Open to freelance projects and full-time remote roles.** Reach out on LinkedIn or by email.
+AI and automation engineer based in Guadalajara, Mexico. I build production AI systems end to end: LLM agents with human-in-the-loop approvals, on-device voice assistants, n8n and API automations, FastAPI backends and real-time computer vision (0.859 macro-F1 at 68 FPS on CPU). B.Sc. candidate in AI and Data Science at the University of Guadalajara. Open to freelance work and full-time remote roles.
+
 </details>
